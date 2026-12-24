@@ -1,0 +1,25 @@
+{
+ "id": "./",
+ "name": "Mapa Numerológico Cabalístico",
+ "short_name": "Mapa Cabalístico",
+ "lang": "pt-BR",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#143d33",
+ "theme_color": "#143d33",
+ "icons": [
+  {
+   "src": "icone.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
