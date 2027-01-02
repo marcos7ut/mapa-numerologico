@@ -15,7 +15,7 @@
 //      buscada com internet, mas o cache antigo não é limpo).
 //   2. Suba este sw.js junto com o index.html novo, na mesma pasta.
 
-const VERSAO = '2027.01.02-4';
+const VERSAO = '2027.01.02-5';
 
 // Nome do cache desta versão. Cada versão tem o seu; os antigos são
 // apagados na ativação (ver o evento "activate" mais abaixo).
